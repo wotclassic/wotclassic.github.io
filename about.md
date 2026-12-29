@@ -127,7 +127,7 @@ excerpt: Познакомьтесь с командой, стоящей за п�
 ![UotsonDesign]({{ '/assets/img/avatars/uotson.jpg' | relative_url }}){: .pic }
 {: style="float: right;" }
 
-## UotsonDesign
+### UotsonDesign
 
 - **Игровой никнейм:** [Uotson](https://tanki.su/ru/community/accounts/123694095-Uotson/){: target="_blank" } (RUBY)
 
@@ -135,7 +135,7 @@ excerpt: Познакомьтесь с командой, стоящей за п�
 
 <div style="float: right; text-align: right;"><img alt="Jax" src="{{ '/assets/img/avatars/jax.webp' | relative_url }}" class="pic">{% include socials.html person="jax" %}</div>
 
-## Jax
+### Jax
 
 - **Игровой никнейм:** [DjMc2020](https://tanki.su/ru/community/accounts/7881346-DjMc2020/){: target="_blank" } (RUBY)
 - **Чем занимается:**
@@ -148,16 +148,12 @@ excerpt: Познакомьтесь с командой, стоящей за п�
 ![Ben]({{ '/assets/img/avatars/ben.webp' | relative_url }}){: .pic }
 {: style="float: right;" }
 
-## Ben
+### Ben
 
 - **Игровой никнейм:** [Rammelreiner89](https://tanki.su/ru/community/accounts/271662909-Rammelreiner89/){: target="_blank" } (RUBY)
-- **Чем занимается:** разработка карт, скайбоксов и эффектов.
+- **Чем занимается:** разработка карт, скайбоксов, ангаров и эффектов.
 
 ---
-
-## Особая благодарность
-
-- **Jax_EU** --- коммьюнити-менеджер англоязычной аудитории проекта, помощь в переводе интерфейсных модов на английский.
 
 ## Бывшие участники проекта
 
