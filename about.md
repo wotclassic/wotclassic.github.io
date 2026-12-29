@@ -114,31 +114,6 @@ excerpt: Познакомьтесь с командой, стоящей за п�
 
 ---
 
-![kostikmalish]({{ '/assets/img/avatars/kostikmalish.jpg' | relative_url }}){: .pic }
-{: style="float: right;" }
-
-### kostikmalish
-
-- **Игровой никнейм:** [kostikmalish](https://tanki.su/ru/community/accounts/23490478-kostikmalish/){: target="_blank" } (RUBY)
-- **Чем занимается:**
-  - работа над SD-моделями Франции;
-  - разработка старых карт.
-
----
-
-![Пачули]({{ '/assets/img/avatars/pachuli.jpg' | relative_url }}){: .pic }
-{: style="float: right;" }
-
-### Пачули
-
-- **Игровой никнейм:** [Kisliy126](https://tanki.su/ru/community/accounts/23057231-Kisliy126/){: target="_blank" } (RUBY)
-- **Чем занимается:**
-  - работа над SD-моделями СССР и США;
-  - разработка старых карт;
-  - помощь с работой над ангарами.
-
----
-
 ![Yuratoshi]({{ '/assets/img/avatars/yuratoshi.jpg' | relative_url }}){: .pic }
 {: style="float: right;" }
 
@@ -147,14 +122,36 @@ excerpt: Познакомьтесь с командой, стоящей за п�
 - **Игровой никнейм:** [Yuratoshi](https://tanki.su/ru/community/accounts/47093233-Yuratoshi/){: target="_blank" } (RUBY)
 - **Чем занимается:** помощь в обслуживании веб-портала.
 
-<!-- ---
+---
+
+![UotsonDesign]({{ '/assets/img/avatars/uotson.jpg' | relative_url }}){: .pic }
+{: style="float: right;" }
 
 ## UotsonDesign
 
-![UotsonDesign]({{ '/assets/img/avatars/uotson.jpg' | relative_url }}){: .pic style="position: relative; margin-top: -40px; border: 1px #000 solid; width: 128px; height: 128px; display: block;" }
+- **Игровой никнейм:** [Uotson](https://tanki.su/ru/community/accounts/123694095-Uotson/){: target="_blank" } (RUBY)
 
-- **Игровой никнейм:** [???](){: target="_blank" } (RUBY)
-- **Чем занимается:** . -->
+---
+
+<div style="float: right; text-align: right;"><img alt="Jax" src="{{ '/assets/img/avatars/jax.webp' | relative_url }}" class="pic">{% include socials.html person="jax" %}</div>
+
+## Jax
+
+- **Игровой никнейм:** [DjMc2020](https://tanki.su/ru/community/accounts/7881346-DjMc2020/){: target="_blank" } (RUBY)
+- **Чем занимается:**
+  - коммьюнити-менеджер англоязычной аудитории проекта;
+  - помощь в переводе интерфейсных модов на английский;
+  - разработка звуков и интерфейсов.
+
+---
+
+![Ben]({{ '/assets/img/avatars/ben.webp' | relative_url }}){: .pic }
+{: style="float: right;" }
+
+## Ben
+
+- **Игровой никнейм:** [Rammelreiner89](https://tanki.su/ru/community/accounts/271662909-Rammelreiner89/){: target="_blank" } (RUBY)
+- **Чем занимается:** разработка карт, скайбоксов и эффектов.
 
 ---
 
@@ -166,7 +163,9 @@ excerpt: Познакомьтесь с командой, стоящей за п�
 
 - **kinasura** --- создание оригинального звукового мода и первого зимнего ангара.
 - **_KILLER_2017** --- помощь со звуками и интерфейсом.
-- **test_account_01** --- Белый Тигр, Белый Тигр: Двойная Атака, Тёмная Сторона Марса: Запретная зона, Луганский Ангар, Ангары первого поколения, SD-Модели, а так же старые карты. 
+- **test_account_01** --- Белый Тигр, Белый Тигр: Двойная Атака, Тёмная Сторона Марса: Запретная зона, Луганский Ангар, Ангары первого поколения, SD-Модели, а так же старые карты.
+- **kostikmalish** --- работа над SD-моделями Франции, разработка старых карт.
+- **Пачули** --- работа над SD-моделями СССР и США, разработка старых карт, помощь с работой над ангарами.
 
 ---
 
