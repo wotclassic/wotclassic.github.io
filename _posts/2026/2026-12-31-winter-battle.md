@@ -66,9 +66,9 @@ image: /assets/img/news/thumbnail/winter_mode.png
 
 Все просто - скачивайте мод ниже в свой клиент «Мира танков» и присоединяйтесь к игре!
 
-{% include button.html disabled=false url='https://files.valspace.ru/mr_bendy/mto_mods/wek_winter_battle_1.47.0.0_3.exe' text='Скачать' %}
+{% include button.html disabled=false url='https://files.valspace.ru/mr_bendy/mto_mods/mto_winter_battle_1.47.0.0_3.exe' text='Скачать' %}
 
-###### [Альтернативная ссылка](https://frtejmub9vny.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/files/wek_winter_battle_1.47.0.0_3.exe)
+###### [Альтернативная ссылка](https://frtejmub9vny.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/files/mto_winter_battle_1.47.0.0_3.exe)
 {: style="text-align: center" }
 
 ---
